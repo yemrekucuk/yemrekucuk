@@ -7,9 +7,9 @@ testing (PostgreSQL) araçlarıyla uçtan uca test automation stratejileri
 kurgulayan bir QA Automation Engineer'ım.
 
 Şu an DACH pazarına yönelik, ZUGFeRD uyumlu bir B2B SaaS e-fatura ürününde
-QA Team Lead olarak görev alıyorum — test ekibi koordinasyonu, task
-delegasyonu ve Playwright/TypeScript ile sıfırdan UI automation framework
-geliştirme sürecini yürütüyorum.
+QA Team Lead olarak görev alıyorum. Test ekibi koordinasyonu ve task
+delegasyonunu yürütürken, Playwright/TypeScript ile sıfırdan bir UI
+automation framework geliştiriyorum.
 
 #### 🎓 Certification
 ![TechPro](https://img.shields.io/badge/TechPro%20Education-Full--Stack%20SDET-blue?style=flat)

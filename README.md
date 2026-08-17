@@ -1,16 +1,21 @@
-## Hi there 👋
+### QA Automation Engineer | SDET
 
-<!--
-**yemrekucuk/yemrekucuk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+UI automation (Playwright/TypeScript), API testing (Postman) ve database 
+testing (PostgreSQL) araçlarıyla uçtan uca test automation stratejileri 
+kurgulayan bir QA Automation Engineer'ım.
 
-Here are some ideas to get you started:
+Şu an DACH pazarına yönelik, ZUGFeRD uyumlu bir B2B SaaS e-fatura ürününde 
+QA Team Lead olarak görev alıyorum — test ekibi koordinasyonu, task 
+delegasyonu ve Playwright/TypeScript ile sıfırdan UI automation framework 
+geliştirme sürecini yürütüyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech Stack:**
+Playwright · TypeScript · Selenium · TestNG · Postman · PostgreSQL · SQL · 
+Git · Jira
+
+**Focus Areas:**
+- Test Automation Framework Development
+- API Testing & Cross-layer E2E Strategy
+- Manual & Automated Testing (UI/API/DB)
+
+🔗 [LinkedIn](https://linkedin.com/in/yunusemrekucuk-qa/)
